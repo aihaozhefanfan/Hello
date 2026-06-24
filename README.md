@@ -7,3 +7,4 @@
  - feature-C
  - faeture-D
  - feature-D
+ - feature-E
